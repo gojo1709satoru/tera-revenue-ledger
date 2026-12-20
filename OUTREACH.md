@@ -53,11 +53,10 @@ email gojo1709satoru@gmail.com.
 **Post 1**
 I built a website for a company that doesn't exist.
 
-Tera claims to be heading for $1T/month. It has a live revenue simulator, pricing
-toggle, FAQ, and a working email form.
+Tera claims to be heading for $1T/month — live simulator, pricing, FAQ, working
+email form.
 
-The whole thing is one hand-written HTML file — no frameworks, no templates, no
-external assets.
+One hand-written HTML file. No frameworks, no templates, no external assets.
 
 https://gojo1709satoru.github.io/tera-revenue-ledger/
 
