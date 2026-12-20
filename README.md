@@ -21,6 +21,7 @@ Pages rebuilds within a minute.
 - `index.html` — Tera, the fictional revenue-ledger demo (honesty note in the footer and FAQ).
 - `hire.html` — Saadhana's real offer: hand-coded one-page sites, from $199, live in 48 hours.
 - `og.png`, `hire-og.png` — 1200×630 social share cards.
+- `OUTREACH.md` — launch posts, cold outreach, follow-ups, week-one playbook.
 - `.nojekyll` — tells Pages to serve files raw.
 
 ## Email capture
